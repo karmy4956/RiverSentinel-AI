@@ -1,0 +1,9 @@
+Stop the server. Merge these files into your existing Step-14_RiverSentinel_V10 folder (including site/app.js). Back up first.
+Run in that folder using PowerShell:
+uv pip install --python ..\.riversentinel\Scripts\python.exe opencv-contrib-python-headless
+New-Item -ItemType Directory -Force models
+curl.exe -fL https://raw.githubusercontent.com/Saafke/EDSR_Tensorflow/master/models/EDSR_x4.pb -o models/EDSR_x4.pb
+..\.riversentinel\Scripts\python.exe ai_clarity.py
+..\.riversentinel\Scripts\python.exe Diagnose_Evidence.py
+..\.riversentinel\Scripts\python.exe server.py --enable-scan
+Open http://127.0.0.1:8766 and choose Enhanced clarity after generating a comparison. Original saved evidence is not AI-enhanced. Model estimates appearance, not ground truth; measurements remain unchanged. Model download and live inference need testing on your PC. If model fails, restore backed-up files. Avoid installing multiple OpenCV variants in the same environment.

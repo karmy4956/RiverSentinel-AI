@@ -1,4 +1,6 @@
-streamlit
-pandas
-plotly
-folium
+pandas>=2,<4
+numpy>=1.26,<3
+scikit-learn>=1.4,<2
+earthengine-api
+
+Pillow>=10,<13

@@ -1,0 +1,4 @@
+V10 PNG transport repair
+PASSED locally: 4 unit tests (strict PNG decoding and shape/transparency validation, simulated explicit PNG API request, rejection of invalid/non-binary masks, enhancement, gain/loss arithmetic and missing-data handling, year selection); Python compilation; JS syntax; snapshot build.
+PENDING: real authenticated PNG response and selected year generation, online map rendering and Windows launcher. The API request test uses simulated PNG bytes, not actual satellite data. The included Diagnose_Evidence.py checks the real response and exact failure on the user's authorized computer. Display enhancement is conventional image processing, not a trained AI model; source resolution remains 10 m, water analysis 20 m.
+PASSED: local HTTP status and data endpoints (102 records); original data and evidence byte-for-byte comparison with V9. Chromium loopback browser navigation was blocked by the test environment; browser integration remains unverified.

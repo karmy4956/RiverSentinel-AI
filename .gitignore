@@ -1,7 +1,12 @@
-.venv/
-.riversentinel/
 __pycache__/
-.streamlit/secrets.toml
+*.tmp
 .env
-*.pem
-credentials.json
+.venv*/
+.riversentinel/
+credentials*
+*service-account*.json
+rs_scan_*/
+
+Evidence_Cache/
+
+Diagnostic_Images/
